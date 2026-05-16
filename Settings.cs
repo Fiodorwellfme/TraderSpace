@@ -35,7 +35,7 @@ namespace TraderSpace
             ConfigEntries.Add(NameOffsetX = Bind(config, onChanged, "Name", "Name X Offset", 420f,
                 new ConfigDescription(
                     "Horizontal offset for the player name.",
-                    new AcceptableValueRange<float>(104f, 600f),
+                    new AcceptableValueRange<float>(104f, 800f),
                     new ConfigurationManagerAttributes { IsAdvanced = false })));
             ConfigEntries.Add(NameOffsetY = Bind(config, onChanged, "Name", "Name Y Offset", -2f,
                 new ConfigDescription(
@@ -45,7 +45,7 @@ namespace TraderSpace
             ConfigEntries.Add(MoneyOffsetX = Bind(config, onChanged, "Money", "Money X Offset", 154f,
                 new ConfigDescription(
                     "Horizontal offset for the money display.",
-                    new AcceptableValueRange<float>(32f, 540f),
+                    new AcceptableValueRange<float>(32f, 800f),
                     new ConfigurationManagerAttributes { IsAdvanced = false })));
             ConfigEntries.Add(MoneyOffsetY = Bind(config, onChanged, "Money", "Money Y Offset", -5f,
                 new ConfigDescription(
