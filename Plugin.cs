@@ -7,7 +7,7 @@ using UnityEngine;
 
 namespace TraderSpace
 {
-    [BepInPlugin("com.fiodor.traderspace", "Trader Space", "1.0.0")]
+    [BepInPlugin("com.fiodor.traderspace", "Trader Space", "1.0.1")]
     public sealed class Plugin : BaseUnityPlugin
     {
         internal static ManualLogSource LogSource;
@@ -18,7 +18,7 @@ namespace TraderSpace
             Settings.Init(Config, OnConfigChanged);
             new TradingPlayerPanelSetPatch().Enable();
 
-            Logger.LogInfo("Trader Space 1.0.0 loaded.");
+            Logger.LogInfo("Trader Space 1.0.1 loaded.");
         }
 
         private void OnConfigChanged(object sender, EventArgs e)
