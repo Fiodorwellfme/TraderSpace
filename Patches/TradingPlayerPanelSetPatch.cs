@@ -152,7 +152,7 @@ namespace TraderSpace
 
         private static GameObject GetFieldGameObject(TradingPlayerPanel panel, string fieldName)
         {
-            FieldInfo field = typeof(TradingPlayerPanel).GetField(fieldName, BindingFlags.Instance | BindingFlags.NonPublic);
+            FieldInfo field = typeof(TradingPlayerPanel).GetField(fieldName, BindingFlags.Instance | BindingFlags.Public| BindingFlags.NonPublic);
             object value = field?.GetValue(panel);
 
             if (value is GameObject gameObject)
